@@ -1,0 +1,18 @@
+{
+  "checkoutHosts": [
+    "buy.polar.sh",
+    "checkout.stripe.com",
+    "buy.stripe.com",
+    "razorpay.com"
+  ],
+  "checkouts": {
+    "https://buy.polar.sh/polar_cl_4mrUXvOPjiB4LEIEBsVyJshejMA8oq7XIHPQV163dbE": {
+      "product": "Resilient AI Worker Kit (Enterprise Edition)",
+      "priceUsd": 39
+    },
+    "https://buy.polar.sh/polar_cl_aChnKOBlSuTr0gEWTc1tZdxEFtcx3EuRWja9l4R1qiW": {
+      "product": "Hybrid AI On-Device & Cloud Router Kit",
+      "priceUsd": 49
+    }
+  }
+}

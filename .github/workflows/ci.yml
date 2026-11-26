@@ -1,0 +1,26 @@
+name: CI
+
+"on":
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests
+        run: node --test
+      - name: Known-good fixture audit
+        run: npm run audit -- test/fixtures/valid-kit.html test/fixtures/catalog.json
+      - name: Known-bad fixture must fail
+        shell: bash
+        run: |
+          if npm run audit -- test/fixtures/broken-invoiceflow.html test/fixtures/catalog.json; then
+            echo "Expected the broken fixture to fail" >&2
+            exit 1
+          fi
