@@ -71,3 +71,7 @@ All six tests pass locally on Node 24.19.0. No dependency install is required.
 ## Disclosure
 
 Independent, AI-assisted work by a student based in Lucknow, India. No agency, senior-tenure or production-audit claim is made. A fixed-scope setup package is advertised on the storefront; advertised prices are **not** received income.
+
+## Fixed-scope setup package
+
+A buyer can request the **Checkout Link Consistency Gate** setup for USD 100 through the no-gate Contra service page: https://contra.com/s/UeRvr6OO-checkout-link-consistency-gate-offline-ci-fix. This is an advertised service, not a completed order or received income. Scope, acceptance checks and funded payment terms are agreed in writing before any work starts. The request page https://sidsri14.github.io/request-work.html opens an email in the buyer's own mail client; it does not create an account or collect card, wallet, KYC or tax details.
