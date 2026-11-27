@@ -75,3 +75,5 @@ Independent, AI-assisted work by a student based in Lucknow, India. No agency, s
 ## Fixed-scope setup package
 
 A buyer can request the **Checkout Link Consistency Gate** setup for USD 100 through the no-gate Contra service page: https://contra.com/s/UeRvr6OO-checkout-link-consistency-gate-offline-ci-fix. This is an advertised service, not a completed order or received income. Scope, acceptance checks and funded payment terms are agreed in writing before any work starts. The request page https://sidsri14.github.io/request-work.html opens an email in the buyer's own mail client; it does not create an account or collect card, wallet, KYC or tax details.
+
+You can try the same rules for free in your browser at https://sidsri14.github.io/checkout-audit.html. It is a client-side checker with no upload, account, form endpoint, card or wallet; the bundled example reproduces the historical InvoiceFlow product/price mismatch.
